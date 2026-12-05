@@ -4,11 +4,11 @@
 
 A calm, responsive first-aid companion with an instant browser-based chat, quick topic prompts, and an at-a-glance first-aid library.
 
-## Live demo
+## Live URL
 
-**https://007-007-uzi.github.io/first-aid-chatbot/**
+Expected URL after GitHub Pages is enabled: **https://007-007-uzi.github.io/first-aid-chatbot/**
 
-The site is deployed automatically to GitHub Pages whenever changes are pushed to `main`. The first deployment may take a few minutes after GitHub Pages is enabled for the repository.
+The deployment is not live until the repository's Pages source is set to **GitHub Actions** in **Settings → Pages**. After that, pushes to `main` deploy automatically.
 
 ## Features
 
