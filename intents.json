@@ -1,0 +1,59 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning", "Good evening"],
+      "responses": ["Hello! How can I help with first aid guidance?", "Hi! Please describe the injury or emergency."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye", "See you", "Exit", "Quit"],
+      "responses": ["Take care and stay safe!", "Goodbye. Please seek professional help when needed."]
+    },
+    {
+      "tag": "cut",
+      "patterns": ["I got a cut", "I have a wound", "My skin is bleeding", "Small cut", "How to treat a cut?"],
+      "responses": ["Wash your hands, gently rinse the cut with clean water, apply pressure with sterile gauze to stop bleeding, then cover it with a sterile dressing. Seek medical care if bleeding is heavy or does not stop."]
+    },
+    {
+      "tag": "burn",
+      "patterns": ["I got a burn", "My skin is burned", "How to treat a burn", "Hot water burn", "Fire burn"],
+      "responses": ["Cool the burn with running cool water for 20 minutes. Remove nearby jewelry or tight items, cover it with sterile non-stick dressing, and do not apply ice or grease. Seek urgent help for severe, large, electrical, or chemical burns."]
+    },
+    {
+      "tag": "nosebleed",
+      "patterns": ["My nose is bleeding", "Nose bleed", "How to stop nosebleeding"],
+      "responses": ["Sit upright and lean slightly forward. Pinch the soft part of the nose continuously for 10 to 15 minutes while breathing through the mouth. Do not tilt your head backward. Get urgent care if bleeding continues."]
+    },
+    {
+      "tag": "sprain",
+      "patterns": ["I sprained my ankle", "I hurt my wrist", "My joint is swollen", "Sprain treatment"],
+      "responses": ["Rest the injured area and avoid putting weight on it. Use a compression bandage and elevate the limb. Apply a wrapped cold pack for 15 to 20 minutes. Seek care if there is severe pain, deformity, numbness, or inability to use the joint."]
+    },
+    {
+      "tag": "choking",
+      "patterns": ["Someone is choking", "Person cannot breathe", "Choking emergency", "Food stuck in throat"],
+      "responses": ["Call emergency services immediately. If the person cannot cough, speak, or breathe, give back blows and abdominal thrusts according to the emergency protocol where you are. A trained person should begin CPR if they become unconscious and stop breathing normally."]
+    },
+    {
+      "tag": "fainting",
+      "patterns": ["Someone fainted", "Person passed out", "They lost consciousness"],
+      "responses": ["Check emergency response and breathing. If safe, lay the person flat, loosen tight clothing, and raise their legs. Call emergency services if they do not wake quickly or have difficulty breathing. Do not give food or drink to an unconscious person."]
+    },
+    {
+      "tag": "poison",
+      "patterns": ["Someone swallowed poison", "Chemical poisoning", "Food poisoning", "Poison emergency"],
+      "responses": ["Call your local poison control center or emergency services immediately. Do not induce vomiting unless a medical professional tells you to. Keep the product container and follow the emergency operator's instructions."]
+    },
+    {
+      "tag": "emergency",
+      "patterns": ["Emergency", "Call ambulance", "Life threatening emergency", "Serious injury", "Cannot breathe"],
+      "responses": ["This may be a medical emergency. Call your local emergency number now. Follow the operator's instructions and do not delay seeking professional care."]
+    },
+    {
+      "tag": "unknown",
+      "patterns": ["What is first aid", "Tell me about safety", "Help me"],
+      "responses": ["Please describe the injury, symptom, or emergency more clearly so I can provide relevant general first aid information."]
+    }
+  ]
+}
