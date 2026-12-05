@@ -1,5 +1,7 @@
 # Carely — First Aid Chatbot
 
+[![Deploy to GitHub Pages](https://github.com/007-007-uzi/first-aid-chatbot/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/007-007-uzi/first-aid-chatbot/actions/workflows/deploy-pages.yml)
+
 A calm, responsive first-aid companion with an instant browser-based chat, quick topic prompts, and an at-a-glance first-aid library.
 
 ## Live demo
