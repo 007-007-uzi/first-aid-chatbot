@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f8f6">
+    <meta name="description" content="Get clear, practical first-aid guidance in seconds. Free, private, and available whenever you need it.">
+    <title>Carely — First aid, made clearer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Carely home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none"><path d="M16 3.5 26.8 8v7.1c0 6.7-4.6 11.6-10.8 14-6.2-2.4-10.8-7.3-10.8-14V8L16 3.5Z" fill="currentColor"/><path d="M14.4 9.5h3.2v4.9h4.9v3.2h-4.9v4.9h-3.2v-4.9H9.5v-3.2h4.9V9.5Z" fill="white"/></svg>
+          </span>
+          <span>carely<span class="brand-period">.</span></span>
+        </a>
+        <nav class="topbar-right" aria-label="Main navigation">
+          <a class="nav-link" href="#first-aid">First aid library</a>
+          <span class="privacy-pill"><span></span> Private &amp; secure</span>
+        </nav>
+      </header>
+
+      <main>
+        <section class="intro" aria-labelledby="page-title">
+          <div class="intro-copy">
+            <div class="eyebrow"><span class="pulse-dot"></span> HERE WHEN YOU NEED US</div>
+            <h1 id="page-title">A little help.<br><span>A lot more peace of mind.</span></h1>
+            <p>Clear first-aid steps for life's unexpected moments. Tell us what's happening and we'll help you figure out what to do next.</p>
+            <div class="intro-trust">
+              <span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 10 3.2 3.2L15.5 6" /></svg> Simple, step-by-step guidance</span>
+              <span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 10 3.2 3.2L15.5 6" /></svg> No sign-up needed</span>
+            </div>
+          </div>
+          <div class="intro-illustration" aria-hidden="true">
+            <div class="illustration-orbit orbit-one"></div>
+            <div class="illustration-orbit orbit-two"></div>
+            <div class="illustration-center">
+              <svg viewBox="0 0 100 100" fill="none"><path d="M50 10 80 22.5v19.7c0 18.6-12.8 32.2-30 38.8-17.2-6.6-30-20.2-30-38.8V22.5L50 10Z" fill="#D9F0E7"/><path d="M50 27v33M33.5 43.5h33" stroke="#247A5A" stroke-width="8" stroke-linecap="round"/><circle cx="77" cy="71" r="13" fill="#E9A64C"/><path d="m71.5 71 3.7 3.7 7.3-7.3" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="float-card float-card-top"><span class="float-icon">✳</span> Calm, clear guidance</div>
+            <div class="float-card float-card-bottom"><span class="float-check">✓</span> Help is always close</div>
+          </div>
+        </section>
+
+        <section class="workspace" aria-label="First aid assistant">
+          <div class="chat-card">
+            <div class="chat-header">
+              <div class="assistant-avatar">
+                <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3.5 26.8 8v7.1c0 6.7-4.6 11.6-10.8 14-6.2-2.4-10.8-7.3-10.8-14V8L16 3.5Z" fill="currentColor"/><path d="M14.4 9.5h3.2v4.9h4.9v3.2h-4.9v4.9h-3.2v-4.9H9.5v-3.2h4.9V9.5Z" fill="white"/></svg>
+              </div>
+              <div class="assistant-heading">
+                <h2>Carely assistant</h2>
+                <span><i></i> Ready to help</span>
+              </div>
+              <span class="chat-header-note">FIRST AID GUIDE</span>
+            </div>
+            <div class="emergency-banner" role="note">
+              <span class="emergency-icon" aria-hidden="true">!</span>
+              <p><strong>Life-threatening emergency?</strong> Call your local emergency number now. Don't wait for a chat reply.</p>
+            </div>
+            <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-relevant="additions">
+              <div class="message-row bot-row">
+                <div class="message-avatar" aria-hidden="true">✳</div>
+                <div>
+                  <div class="message-bubble bot-bubble">
+                    <p>Hi there, I'm glad you reached out. Tell me what's happened, and I'll share some simple first-aid steps.</p>
+                    <p class="message-disclaimer">I can offer general guidance, but I'm not a substitute for a medical professional.</p>
+                  </div>
+                  <span class="message-time">JUST NOW</span>
+                </div>
+              </div>
+            </div>
+            <div class="suggestions" aria-label="Suggested questions">
+              <span class="suggestions-label">QUICK START</span>
+              <div class="suggestion-list">
+                <button type="button" class="suggestion-chip" data-prompt="How do I care for a small cut?"><span>🩹</span> Small cut</button>
+                <button type="button" class="suggestion-chip" data-prompt="What should I do for a burn?"><span>♨️</span> Burn</button>
+                <button type="button" class="suggestion-chip" data-prompt="Someone has a nosebleed"><span>🩸</span> Nosebleed</button>
+                <button type="button" class="suggestion-chip" data-prompt="Someone is choking"><span>🫁</span> Choking</button>
+              </div>
+            </div>
+            <form class="chat-composer" id="chat-form">
+              <label class="sr-only" for="chat-input">Describe what happened</label>
+              <input id="chat-input" name="message" type="text" placeholder="Describe what's happening..." autocomplete="off" maxlength="500" required>
+              <button class="send-button" type="submit" aria-label="Send message">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m21 3-7.2 18-3.9-7.9L2 9.2 21 3Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 3 9.9 13.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </form>
+            <div class="composer-footnote"><span>🔒</span> Your messages stay in this browser session.</div>
+          </div>
+
+          <aside class="side-column">
+            <div class="help-card">
+              <div class="help-card-top"><span class="help-icon">✦</span><span class="help-label">A GOOD FIRST STEP</span></div>
+              <h3>Take a breath.<br>You're in the right place.</h3>
+              <p>When something unexpected happens, knowing one helpful next step can make all the difference.</p>
+              <div class="help-divider"></div>
+              <div class="help-note"><span>💚</span><span>Stay calm, keep the person safe, and get professional help if you're unsure.</span></div>
+            </div>
+            <div class="library-card" id="first-aid">
+              <div class="library-heading">
+                <div><span class="library-overline">QUICK REFERENCE</span><h3>First aid library</h3></div>
+                <span class="library-flower" aria-hidden="true">✳</span>
+              </div>
+              <a class="library-link" href="#chat-input" data-library-prompt="How do I care for a small cut?"><span class="library-emoji">🩹</span><span><strong>Cuts &amp; scrapes</strong><small>Clean, protect, and monitor</small></span><span class="link-arrow">↗</span></a>
+              <a class="library-link" href="#chat-input" data-library-prompt="What should I do for a burn?"><span class="library-emoji">♨️</span><span><strong>Burns</strong><small>Cool the area and cover it</small></span><span class="link-arrow">↗</span></a>
+              <a class="library-link" href="#chat-input" data-library-prompt="Someone has a nosebleed"><span class="library-emoji">🩸</span><span><strong>Nosebleeds</strong><small>Lean forward and apply pressure</small></span><span class="link-arrow">↗</span></a>
+              <a class="library-link" href="#chat-input" data-library-prompt="I think I sprained my ankle"><span class="library-emoji">🦶</span><span><strong>Sprains</strong><small>Rest, support, and elevate</small></span><span class="link-arrow">↗</span></a>
+              <a class="library-all" href="#chat-input">Ask about another situation <span>→</span></a>
+            </div>
+          </aside>
+        </section>
+        <p class="bottom-disclaimer">Carely shares general first-aid information for educational purposes only. It cannot diagnose or treat medical conditions. In an emergency, call your local emergency services.</p>
+      </main>
+      <footer class="footer"><a class="footer-brand" href="#">carely<span>.</span></a><span>Made with care. Here to help when it matters.</span><span class="footer-status"><i></i> Available 24/7</span></footer>
+    </div>
+    <script src="./app.js" defer></script>
+  </body>
+</html>
